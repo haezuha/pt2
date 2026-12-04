@@ -76,20 +76,20 @@
                     <div class="carousel-item active">
                         <div class="row g-3">
                             <div class="col-md-4">
-                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="products.php">
-                                    <img class="img-fluid bg-light p-3" src="images/gym chalk 400g.png" alt="Gym chalk, 400 grams">
+                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="<?= BASE_URL ?>productcontroller">
+                                    <img class="img-fluid bg-light p-3" src="<?= BASE_URL ?>images/p004.png" alt="Gym chalk, 400 grams">
                                     <div class="card-body"><span class="small fw-bold text-uppercase text-warning-emphasis">Grip essential</span><h3 class="h5 fw-bold mt-1 mb-0">Gym Chalk</h3></div>
                                 </a>
                             </div>
                             <div class="col-md-4">
-                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="products.php">
-                                    <img class="img-fluid bg-light p-3" src="images/black strap.png" alt="Black lifting straps">
+                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="<?= BASE_URL ?>productcontroller">
+                                    <img class="img-fluid bg-light p-3" src="<?= BASE_URL ?>images/p012.png" alt="Black lifting straps">
                                     <div class="card-body"><span class="small fw-bold text-uppercase text-warning-emphasis">Stay secure</span><h3 class="h5 fw-bold mt-1 mb-0">Lifting Straps</h3></div>
                                 </a>
                             </div>
                             <div class="col-md-4">
-                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="products.php">
-                                    <img class="img-fluid bg-light p-3" src="images/gym chalk liquid 400ml.png" alt="Liquid gym chalk, 400 milliliters">
+                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="<?= BASE_URL ?>productcontroller">
+                                    <img class="img-fluid bg-light p-3" src="<?= BASE_URL ?>images/p007.png" alt="Liquid gym chalk, 400 milliliters">
                                     <div class="card-body"><span class="small fw-bold text-uppercase text-warning-emphasis">Ready to lift</span><h3 class="h5 fw-bold mt-1 mb-0">Liquid Chalk</h3></div>
                                 </a>
                             </div>
@@ -98,20 +98,20 @@
                     <div class="carousel-item">
                         <div class="row g-3">
                             <div class="col-md-4">
-                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="products.php">
-                                    <img class="img-fluid bg-light p-3" src="images/blue camo strap.png" alt="Blue camouflage lifting straps">
+                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="<?= BASE_URL ?>productcontroller">
+                                    <img class="img-fluid bg-light p-3" src="<?= BASE_URL ?>images/p013.png" alt="Blue camouflage lifting straps">
                                     <div class="card-body"><span class="small fw-bold text-uppercase text-warning-emphasis">Make it yours</span><h3 class="h5 fw-bold mt-1 mb-0">Blue Camo Straps</h3></div>
                                 </a>
                             </div>
                             <div class="col-md-4">
-                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="products.php">
-                                    <img class="img-fluid bg-light p-3" src="images/gym chalk ball 200g.png" alt="Gym chalk ball, 200 grams">
+                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="<?= BASE_URL ?>productcontroller">
+                                    <img class="img-fluid bg-light p-3" src="<?= BASE_URL ?>images/p006.png" alt="Gym chalk ball, 200 grams">
                                     <div class="card-body"><span class="small fw-bold text-uppercase text-warning-emphasis">Keep a steady grip</span><h3 class="h5 fw-bold mt-1 mb-0">Chalk Ball</h3></div>
                                 </a>
                             </div>
                             <div class="col-md-4">
-                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="products.php">
-                                    <img class="img-fluid bg-light p-3" src="images/red strap.png" alt="Red lifting straps">
+                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="<?= BASE_URL ?>productcontroller">
+                                    <img class="img-fluid bg-light p-3" src="<?= BASE_URL ?>images/p020.png" alt="Red lifting straps">
                                     <div class="card-body"><span class="small fw-bold text-uppercase text-warning-emphasis">Lift in color</span><h3 class="h5 fw-bold mt-1 mb-0">Red Straps</h3></div>
                                 </a>
                             </div>
@@ -120,20 +120,20 @@
                     <div class="carousel-item">
                         <div class="row g-3">
                             <div class="col-md-4">
-                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="products.php">
-                                    <img class="img-fluid bg-light p-3" src="images/gym chalk 1kg.png" alt="Gym chalk, 1 kilogram">
+                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="<?= BASE_URL ?>productcontroller">
+                                    <img class="img-fluid bg-light p-3" src="<?= BASE_URL ?>images/p005.png" alt="Gym chalk, 1 kilogram">
                                     <div class="card-body"><span class="small fw-bold text-uppercase text-warning-emphasis">Stock up</span><h3 class="h5 fw-bold mt-1 mb-0">Bulk Gym Chalk</h3></div>
                                 </a>
                             </div>
                             <div class="col-md-4">
-                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="products.php">
-                                    <img class="img-fluid bg-light p-3" src="images/yellow strap.png" alt="Yellow lifting straps">
+                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="<?= BASE_URL ?>productcontroller">
+                                    <img class="img-fluid bg-light p-3" src="<?= BASE_URL ?>images/p021.png" alt="Yellow lifting straps">
                                     <div class="card-body"><span class="small fw-bold text-uppercase text-warning-emphasis">Bring the energy</span><h3 class="h5 fw-bold mt-1 mb-0">Yellow Straps</h3></div>
                                 </a>
                             </div>
                             <div class="col-md-4">
-                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="products.php">
-                                    <img class="img-fluid bg-light p-3" src="images/gym chalk with bag 500g.png" alt="Gym chalk with a bag, 500 grams">
+                                <a class="card h-100 overflow-hidden text-decoration-none text-dark" href="<?= BASE_URL ?>productcontroller">
+                                    <img class="img-fluid bg-light p-3" src="<?= BASE_URL ?>images/p009.png" alt="Gym chalk with a bag, 500 grams">
                                     <div class="card-body"><span class="small fw-bold text-uppercase text-warning-emphasis">Gym-bag ready</span><h3 class="h5 fw-bold mt-1 mb-0">Chalk with Bag</h3></div>
                                 </a>
                             </div>
