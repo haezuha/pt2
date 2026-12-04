@@ -21,10 +21,10 @@
                     that help you show up ready for your next workout.
                 </p>
                 <div class="d-flex flex-wrap gap-2">
-                    <a class="btn btn-warning btn-lg rounded-pill px-4" href="products.php">
+                    <a class="btn btn-warning btn-lg rounded-pill px-4" href="<?= BASE_URL ?>productcontroller">
                         Explore products <i class="bi bi-arrow-right ms-1"></i>
                     </a>
-                    <a class="btn btn-outline-light btn-lg rounded-pill px-4" href="orders.php">View orders</a>
+                    <a class="btn btn-outline-light btn-lg rounded-pill px-4" href="<?= BASE_URL ?>ordercontroller">View orders</a>
                 </div>
             </div>
         </section>
@@ -61,7 +61,7 @@
                     <span class="small fw-bold text-uppercase text-warning-emphasis">Find your next essential</span>
                     <h2 class="h3 fw-bold mb-0 mt-1" id="featured-title">Featured gear</h2>
                 </div>
-                <a class="link-dark fw-semibold text-decoration-none" href="products.php">
+                <a class="link-dark fw-semibold text-decoration-none" href="<?= BASE_URL ?>productcontroller">
                     Browse all products <i class="bi bi-arrow-right ms-1"></i>
                 </a>
             </div>
